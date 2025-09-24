@@ -1,5 +1,7 @@
 const express= require('express');
 const router=express.router();
+const Person = require('./../models/person');
+
 
 router.post('/person',async (req,res)=>{
     try{
@@ -47,4 +49,6 @@ router.get('/person/:workType',async(req,res)=>{
     }
 })
 
+
+//comment added for git testing
 module.exports=router;
